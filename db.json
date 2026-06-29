@@ -1,0 +1,71 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "name": "Store Admin",
+      "email": "admin@store.com",
+      "role": "admin",
+      "passwordHash": "2e6c68863081829533dd4b9b5fc16228:e37386acf90914023972fa179a9f6268e1853b3104c214bfcd54b619a8facb18",
+      "createdAt": "2026-06-28T03:12:20.278Z"
+    },
+    {
+      "id": "usr_user",
+      "name": "Demo User",
+      "email": "user@store.com",
+      "role": "user",
+      "passwordHash": "d4e94e5aa3c3614a7fce2f0fb9c57389:a5dcb318b7560b9b679d2ec055c8adec9dd0de3858a7234d4fe6afa6c8363a61",
+      "createdAt": "2026-06-28T03:12:20.303Z"
+    },
+    {
+      "id": "usr_9a841344f95e",
+      "name": "SAI YADESHWARAN",
+      "email": "yadeshwaransai@gmail.com",
+      "role": "user",
+      "passwordHash": "a62ab60d3570a6b521861202f8402907:3ecf476b6a14c327393453ba4b87e93fd776c438d81fe45cc14ab16d208f2505",
+      "createdAt": "2026-06-29T10:31:48.070Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prd_headphones",
+      "name": "Wireless Headphones",
+      "category": "Electronics",
+      "price": 2499,
+      "stock": 18,
+      "description": "Comfortable wireless headphones with long battery life.",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80",
+      "createdAt": "2026-06-28T03:12:20.303Z"
+    },
+    {
+      "id": "prd_backpack",
+      "name": "Travel Backpack",
+      "category": "Accessories",
+      "price": 1699,
+      "stock": 22,
+      "description": "Durable everyday backpack with laptop storage.",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "createdAt": "2026-06-28T03:12:20.303Z"
+    },
+    {
+      "id": "prd_watch",
+      "name": "Smart Watch",
+      "category": "Wearables",
+      "price": 3299,
+      "stock": 12,
+      "description": "Fitness tracking, notifications, and all-day activity stats.",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80",
+      "createdAt": "2026-06-28T03:12:20.303Z"
+    },
+    {
+      "id": "prd_sneakers",
+      "name": "Running Sneakers",
+      "category": "Footwear",
+      "price": 2199,
+      "stock": 30,
+      "description": "Lightweight sneakers for daily training and casual wear.",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "createdAt": "2026-06-28T03:12:20.303Z"
+    }
+  ],
+  "orders": []
+}

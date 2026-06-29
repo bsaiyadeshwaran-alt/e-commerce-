@@ -1,0 +1,18 @@
+{
+  "name": "basic-ecommerce-web-app",
+  "version": "1.0.0",
+  "description": "Basic online store with product management, cart checkout, order tracking, and role-based access.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "node",
+    "rest-api",
+    "orders",
+    "products"
+  ],
+  "author": "",
+  "license": "MIT"
+}
